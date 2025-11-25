@@ -1,10 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
-
 export default function Home() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 to-blue-500">
-      {/* Navbar */}
       <nav className="fixed top-0 w-full bg-white shadow-md z-50  bg-gradient-to-br from-blue-50 to-blue-500">
         <div className="max-w-6xl mx-auto px-4">
           <div className="flex justify-between items-center h-16">
@@ -28,8 +26,6 @@ export default function Home() {
           </div>
         </div>
       </nav>
-
-      {/* Main Content */}
       <div className="flex flex-col items-center pt-16">
         <div className="w-full relative h-[60vh]">
           <Image
@@ -45,9 +41,7 @@ export default function Home() {
             </h1>
           </div>
         </div>
-
         <div className="flex flex-col items-center gap-8 max-w-6xl w-full p-8">
-          {/* Intro Section */}
           <div className="text-center max-w-2xl">
             <p className="text-lg">
               Welcome to Goa - where pristine beaches meet rich Portuguese heritage.
@@ -55,8 +49,6 @@ export default function Home() {
               favorite coastal paradise of India.
             </p>
           </div>
-
-          {/* Featured Attractions */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 w-full">
             <div className="flex flex-col gap-4 p-6 border rounded-lg bg-gradient-to-br from-yellow-100 to-blue-200 hover:shadow-2xl transition-shadow duration-300">
               <h3 className="text-xl font-bold">Beaches</h3>
